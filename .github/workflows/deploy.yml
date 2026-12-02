@@ -1,0 +1,14 @@
+name: Manual Deployment
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: self-hosted
+    steps:
+      - name: Download Repository Code
+        uses: actions/checkout@v4
+
+      - name: Test Server Connection
+        run: echo "GitHub connected to Windows Server successfully!"
