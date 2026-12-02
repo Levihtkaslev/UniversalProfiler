@@ -1,9 +1,11 @@
+name: Manual Deployment
+
+on:
+  workflow_dispatch:
+
 jobs:
   deploy:
     runs-on: self-hosted
-    defaults:
-      run:
-        shell: powershell
 
     steps:
       - name: Download Repository Code
